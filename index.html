@@ -39,10 +39,10 @@
     //   console.log(v.state);
     // });
 
-    let notificationPermissionStatus = Notification.requestPermission();
-    notificationPermissionStatus.then((v)=>{
-      console.log(v);
-    });
+    // let notificationPermissionStatus = Notification.requestPermission();
+    // notificationPermissionStatus.then((v)=>{
+    //   console.log(v);
+    // });
 
     if('serviceWorker' in navigator){
       navigator.serviceWorker.register('./flutter_service_worker.js').then((v)=>{
